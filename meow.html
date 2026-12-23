@@ -1,0 +1,500 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MEOW — Emily Zhang</title>
+<meta name="description" content="MEOW is a semi-autonomous moped designed for nighttime partygoers, with a handlebar console, a dashboard screen and a companion app. A team-of-four interaction design project at CMU, from sketches to cardboard to a 3D-printed model.">
+<link rel="icon" href="assets/img/favicon.png?v=2" type="image/png">
+<link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png?v=2">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body class="case-study case-meow">
+
+<div class="progress" aria-hidden="true"></div>
+
+<a class="skip-link" href="#main">Skip to content</a>
+
+<header class="site-header at-top">
+  <nav class="nav wrap" aria-label="Primary">
+    <div class="nav-group">
+      <a class="nav-link nav-home" href="index.html"><span class="house" aria-hidden="true"></span><span class="visually-hidden">Home</span></a>
+    </div>
+    <div class="nav-group">
+      <a class="nav-link" href="index.html#work" data-nav="work" aria-current="true">Work</a>
+      <a class="nav-link" href="about.html">About</a>
+      <a class="nav-link" href="assets/resume/emily-zhang-resume.pdf?v=2027" target="_blank" rel="noopener">Resume</a>
+    </div>
+  </nav>
+</header>
+
+<main id="main">
+
+  <article>
+
+    <header class="page-head wrap">
+      <h1 class="page-title">MEOW</h1>
+      <p class="page-subtitle">Semi-Autonomous Moped</p>
+
+      <dl class="meta meta-band">
+        <div>
+          <dt>Role</dt>
+          <dd>Interaction Designer<br>&amp; Researcher</dd>
+        </div>
+        <div>
+          <dt>Timeline</dt>
+          <dd>September –<br>December 2026</dd>
+        </div>
+        <div>
+          <dt>Skills</dt>
+          <dd>UI/UX, Prototyping<br>Design Research</dd>
+        </div>
+        <div>
+          <dt>Tools</dt>
+          <dd>Figma<br>FigJam</dd>
+        </div>
+      </dl>
+    </header>
+
+    <div class="wrap">
+
+      <section class="section reveal">
+        <h2 class="label">Context</h2>
+        <div class="prose prose--wide">
+          <p>
+            MEOW is a semi-autonomous moped designed to address safety concerns for
+            nighttime partygoers. It brings together a handlebar console with physical
+            controls, a dashboard screen, and a companion mobile app.
+          </p>
+          <p>
+            We designed around our persona, Nina, a young professional living in the
+            city with an active nightlife. She frequently uses her e-vehicle to travel
+            to evening events, from dinners with friends to concerts and late-night
+            meetups. Micromobility offers her a spontaneous, affordable way to travel
+            short distances, but she wants her nighttime journeys to feel safe and
+            reliable.
+          </p>
+          <p>This was a team-of-four project for Interaction Design Fundamentals at CMU.</p>
+        </div>
+        <figure class="meow-hero">
+          <img src="assets/img/meow/hero-v3.jpg"
+               alt="The MEOW model at an angle: the 3D-printed coral console with its dashboard screen, grey butterfly handlebars and two round mirrors."
+               width="1622" height="1216" decoding="async" fetchpriority="high">
+        </figure>
+      </section>
+
+      <section class="section reveal">
+        <h2 class="label">The problem</h2>
+        <div class="prose prose--wide">
+          <p>
+            Our approach started from Nina’s core need: riding a moped at night while
+            possibly being intoxicated. Late-night streets are darker and emptier, and
+            most vehicles assume a sober, alert rider. So we focused on safety in three
+            areas:
+          </p>
+        </div>
+        <ul class="next-grid meow-problem-cards">
+          <li class="card">
+            <h3 class="feature-title">Route safety</h3>
+            <p>The navigation system optimizes routes using GIS data on street population density, lighting, traffic speed and more.</p>
+          </li>
+          <li class="card">
+            <h3 class="feature-title">Sobriety detection</h3>
+            <p>We built on existing technology, including Nissan’s anti-drunk-driving research and eye tracking through a rider-facing camera.</p>
+          </li>
+          <li class="card">
+            <h3 class="feature-title">Alternatives when intoxicated</h3>
+            <p>The app saves emergency contacts and lets Nina call a ride in-app.</p>
+          </li>
+        </ul>
+      </section>
+
+      <section class="section" aria-labelledby="process-heading">
+        <h2 class="label reveal" id="process-heading">Process</h2>
+
+        <ol class="meow-steps reveal" aria-label="Process steps">
+          <li><span class="process-pill"><span class="meow-step-num">1</span>Idea generation</span></li>
+          <li><span class="process-pill"><span class="meow-step-num">2</span>Storyboards</span></li>
+          <li><span class="process-pill"><span class="meow-step-num">3</span>Concept sketches</span></li>
+          <li><span class="process-pill"><span class="meow-step-num">4</span>User flow</span></li>
+          <li><span class="process-pill"><span class="meow-step-num">5</span>Prototyping</span></li>
+          <li><span class="process-pill"><span class="meow-step-num">6</span>Two rounds of testing</span></li>
+        </ol>
+
+        <div class="meow-blocks">
+
+          <section class="meow-block meow-block--split reveal">
+            <h3 class="feature-title"><span class="meow-head-num">1</span>Idea generation</h3>
+            <div class="meow-text">
+              <div class="prose">
+                <p>Through early idea sketching, we explored a range of moped features around four considerations:</p>
+              </div>
+              <ul class="bullets">
+                <li>Balancing safety with style</li>
+                <li>Offering multiple navigation routes based on rider needs</li>
+                <li>Keeping riders safe when cognitively impaired</li>
+                <li>Delivering information clearly to reduce confusion and trip delays</li>
+              </ul>
+              <div class="prose">
+                <p>
+                  We aimed to generate as many ideas as possible in a short time with divergent
+                  thinking. We narrowed our focus to one central challenge,
+                  <strong>how to assess impairment</strong>, after sharing our sketches.
+                </p>
+              </div>
+            </div>
+            <figure class="archive meow-figure">
+              <img src="assets/img/meow/sketches.jpg"
+                   alt="A grid of thumbnail sketches, one row per teammate and one column for each of the four prompts: safety with style, multiple routes, safety when impaired, and clear information."
+                   width="1600" height="1404" loading="lazy" decoding="async">
+              <figcaption>Thumbnail sketches, one column per prompt</figcaption>
+            </figure>
+          </section>
+
+          <section class="meow-block meow-block--split meow-block--flip reveal">
+            <h3 class="feature-title"><span class="meow-head-num">2</span>Storyboards</h3>
+            <div class="meow-text">
+              <div class="prose">
+                <p>We storyboarded Nina’s night, each story running from context to problem to solution to resolution:</p>
+              </div>
+              <ul class="bullets">
+                <li><strong>Getting there:</strong> Nina is riding to a new club and feels unsure about the route. The app lets her choose a route by what she needs most: safety, scenery or speed.</li>
+                <li><strong>Getting home:</strong> Leaving the club, she isn’t sure how drunk she is. The moped responds to how impaired she is: slightly → ride in a supported mode; very → add friction; too far → phone a friend.</li>
+                <li><strong>Arriving in style:</strong> Helmets ruin hair, and there’s nowhere to put a purse. Ideas included a seat compartment with a mirror, so she can touch up when she arrives.</li>
+              </ul>
+            </div>
+            <figure class="archive meow-figure">
+              <img src="assets/img/meow/storyboards.jpg"
+                   alt="Three hand-drawn storyboards: choosing a safe route to a new nightclub, getting home safely at different levels of impairment, and keeping hair and makeup intact with a seat compartment and mirror."
+                   width="1064" height="818" loading="lazy" decoding="async">
+              <figcaption>One storyboard per question</figcaption>
+            </figure>
+          </section>
+
+          <section class="meow-block meow-block--split reveal">
+            <h3 class="feature-title"><span class="meow-head-num">3</span>Concept sketches</h3>
+            <div class="meow-text">
+              <div class="prose">
+                <p>
+                  Next we sketched handlebars, instrument panels and dashboards. We chose
+                  butterfly handlebars based on our research showing they’re the most
+                  comfortable bicycle handlebars, and they leave more room for controls. We kept
+                  them through every iteration.
+                </p>
+              </div>
+            </div>
+            <figure class="archive meow-figure">
+              <img src="assets/img/meow/concept-sketches.jpg"
+                   alt="Sketches of handlebar shapes, cockpit-inspired handles, round instrument panels with auto and power buttons, handlebar controls, and early manual and auto dashboard layouts."
+                   width="1600" height="1133" loading="lazy" decoding="async">
+              <figcaption>Handlebars, instrument panels and first dashboards</figcaption>
+            </figure>
+          </section>
+
+          <section class="meow-block reveal">
+            <h3 class="feature-title"><span class="meow-head-num">4</span>User flow</h3>
+            <ol class="next-grid">
+              <li class="card">
+                <h4 class="feature-title">Before the ride: Gauge impairment</h4>
+                <p>An eye-tracking test on screen checks sobriety. If it fails or can’t tell, Nina is offered a breathalyzer, then the option to phone a friend.</p>
+              </li>
+              <li class="card">
+                <h4 class="feature-title">During the ride: Navigation</h4>
+                <p>The moped guides the route and slows down, with warning lights, if it senses trouble.</p>
+              </li>
+              <li class="card">
+                <h4 class="feature-title">After the ride: Summary &amp; review</h4>
+                <p>Trip details and a quick “did you feel safe?” check that shapes her next route.</p>
+              </li>
+            </ol>
+          </section>
+
+          <section class="meow-block reveal">
+            <h3 class="feature-title"><span class="meow-head-num">5</span>Prototyping &amp; testing</h3>
+            <div class="prose prose--wide">
+              <p>We built three prototypes, each more refined than the last, and tested the first two with users:</p>
+            </div>
+            <ul class="bullets">
+              <li><strong>Cardboard + paper screens:</strong> full scale, so we could move features around and test reach.</li>
+              <li><strong>Labelled cardboard + Figma screens:</strong> to check that every control explained itself.</li>
+              <li><strong>3D-printed model:</strong> our final controls, with a slot for the live dashboard.</li>
+            </ul>
+          </section>
+
+          <section class="meow-block reveal">
+            <h3 class="feature-title"><span class="meow-head-num">6.1</span>Round 1: Think aloud test</h3>
+            <div class="meow-cols">
+              <div>
+                <div class="prose">
+                  <p>Testers thought out loud while working through five scenarios on the cardboard prototype:</p>
+                </div>
+                <ol class="numbered">
+                  <li>Start the moped for the first time.</li>
+                  <li>Signal, inch forward and brake at a four-way stop.</li>
+                  <li>Ask for directions, then switch to auto mode.</li>
+                  <li>Leave a club late, when the moped asks you to check your alcohol level.</li>
+                  <li>Brace for a sudden crash.</li>
+                </ol>
+              </div>
+              <div class="prose">
+                <p>
+                  We tested with a mix of first-time and experienced riders. That helped us
+                  separate <strong>instinct</strong> (what a newcomer guesses) from
+                  <strong>habit</strong> (what an experienced rider expects). One first-timer
+                  simply drove it like a car.
+                </p>
+                <p>
+                  <strong>What we saw:</strong> Nobody agreed on how to speed up. Some didn’t
+                  twist at all, some twisted forward, some backward. Testers swung the
+                  breathalyzer up to their mouths instead of detaching it. One asked,
+                  <em>“What if you smack the power button while riding?”</em>
+                </p>
+              </div>
+            </div>
+
+            <figure class="meow-panel">
+              <div class="leader-scroll">
+                <p class="leader-hint">Swipe sideways to see every label</p>
+                <div class="leader-wrap">
+                  <div class="leader-stage" style="aspect-ratio: 100 / 47.68">
+                      <img src="assets/img/meow/build-1.webp" alt="The first cardboard prototype: a round pink paper screen in a cardboard console, butterfly handlebars with paper-tube grips, an Auto switch on the left bar and a Voice Assistant button on the right bar." width="1400" height="951" loading="lazy" decoding="async" style="left: 23.0%; top: 16.78%; width: 54.0%">
+                      <svg class="leader-lines" viewBox="0 0 100 47.68" aria-hidden="true" focusable="false">
+                        <g fill="none"><path d="M22.00 9.10H30.98Q32.18 9.10 32.18 10.30V14.60"/><path d="M22.00 20.47H26.93Q28.13 20.47 28.13 21.67V23.77"/><path d="M22.00 25.06H33.26"/><path d="M22.00 32.21H40.01"/><path d="M22.00 37.35H48.26Q49.46 37.35 49.46 36.15V34.41"/><path d="M78.00 3.23H51.52Q50.32 3.23 50.32 4.43V17.46"/><path d="M78.00 8.00H56.60Q55.40 8.00 55.40 9.20V18.64"/><path d="M78.00 25.61H62.42"/><path d="M78.00 29.28H67.82"/><path d="M78.00 33.31H61.88"/><path d="M78.00 37.35H58.49Q57.29 37.35 57.29 36.15V30.74"/><path d="M78.00 41.01H52.17Q51.62 41.01 51.62 40.46V39.91"/></g>
+                        <g><circle cx="32.18" cy="14.60" r="0.6"/><circle cx="28.13" cy="23.77" r="0.6"/><circle cx="33.26" cy="25.06" r="0.6"/><circle cx="40.01" cy="32.21" r="0.6"/><circle cx="49.46" cy="34.41" r="0.6"/><circle cx="50.32" cy="17.46" r="0.6"/><circle cx="55.40" cy="18.64" r="0.6"/><circle cx="62.42" cy="25.61" r="0.6"/><circle cx="67.82" cy="29.28" r="0.6"/><circle cx="61.88" cy="33.31" r="0.6"/><circle cx="57.29" cy="30.74" r="0.6"/><circle cx="51.62" cy="39.91" r="0.6"/></g>
+                      </svg>
+                      <span class="leader-label leader-label--l" style="right: 78.6%; top: 19.09%">Mirrors</span>
+                      <span class="leader-label leader-label--l" style="right: 78.6%; top: 42.93%">Light strips for visibility</span>
+                      <span class="leader-label leader-label--l" style="right: 78.6%; top: 52.55%">Auto (SAV) switch</span>
+                      <span class="leader-label leader-label--l" style="right: 78.6%; top: 67.55%">Horn</span>
+                      <span class="leader-label leader-label--l" style="right: 78.6%; top: 78.32%">Power button</span>
+                      <span class="leader-label leader-label--r" style="left: 78.6%; top: 6.78%">Camera to gauge alcohol level with an eye test</span>
+                      <span class="leader-label leader-label--r" style="left: 78.6%; top: 16.78%">Indicator lights (turning, mode, warning)</span>
+                      <span class="leader-label leader-label--r" style="left: 78.6%; top: 53.70%">Voice assistant button</span>
+                      <span class="leader-label leader-label--r" style="left: 78.6%; top: 61.40%">Brake</span>
+                      <span class="leader-label leader-label--r" style="left: 78.6%; top: 69.86%">Turn signals</span>
+                      <span class="leader-label leader-label--r" style="left: 78.6%; top: 78.32%">Breathalyzer</span>
+                      <span class="leader-label leader-label--r" style="left: 78.6%; top: 86.02%">SRS airbag</span>
+                    </div>
+                </div>
+              </div>
+              <figcaption class="meow-panel-caption">Prototype 1: cardboard + paper screens</figcaption>
+            </figure>
+
+            <p class="meow-kicker">What we changed</p>
+            <ul class="next-grid">
+              <li class="card">
+                <h4 class="feature-title">One mode for everyone</h4>
+                <p>We merged “drunk mode” into one auto mode, because impaired riders can’t reliably switch modes themselves.</p>
+              </li>
+              <li class="card">
+                <h4 class="feature-title">Handlebars &amp; controls</h4>
+                <p>Only the right grip twists, and the power button is recessed so it can’t be hit mid-ride.</p>
+              </li>
+              <li class="card">
+                <h4 class="feature-title">A built-in breathalyzer</h4>
+                <p>Testers flipped it toward themselves anyway, so we built it into the console.</p>
+              </li>
+            </ul>
+          </section>
+
+          <section class="meow-block reveal">
+            <h3 class="feature-title"><span class="meow-head-num">6.2</span>Round 2: Testing the refined prototype</h3>
+            <div class="prose">
+              <p>
+                We tested again with the labelled console and the Figma screens. Testers
+                wanted the sobriety check to be <strong>discreet, accurate and
+                hygienic</strong>. They also couldn’t tell what state the moped was in after a
+                failed check.
+              </p>
+            </div>
+
+            <figure class="meow-panel">
+              <div class="meow-panel-pair">
+                <div class="leader-scroll">
+                  <p class="leader-hint">Swipe sideways to see every label</p>
+                  <div class="leader-wrap">
+                    <div class="leader-stage" style="aspect-ratio: 100 / 46.03">
+                        <img src="assets/img/meow/build-2.webp" alt="The second cardboard prototype: a black screen area with a breathalyzer built into the top of the console, an SAV button and a beam switch on the left bar, blinkers and a horn on the left grip, and a single twist grip on the right." width="1400" height="934" loading="lazy" decoding="async" style="left: 23.0%; top: 15.21%; width: 54.0%">
+                        <svg class="leader-lines" viewBox="0 0 100 46.03" aria-hidden="true" focusable="false">
+                          <g fill="none"><path d="M22.00 4.84H43.40Q44.60 4.84 44.60 6.04V17.81"/><path d="M22.00 18.53H34.76Q35.96 18.53 35.96 19.73V23.03"/><path d="M22.00 22.85H30.29"/><path d="M22.00 26.63H27.32"/><path d="M22.00 34.02H33.41Q34.61 34.02 34.61 32.82V30.60"/><path d="M22.00 37.62H37.30Q38.50 37.62 38.50 36.42V30.60"/><path d="M78.00 4.84H52.28Q51.08 4.84 51.08 6.04V16.73"/><path d="M78.00 23.57H63.50"/><path d="M78.00 27.89H73.40Q73.22 27.89 73.22 28.08V28.26"/><path d="M78.00 31.86H67.46Q67.28 31.86 67.28 32.04V32.22"/><path d="M78.00 35.82H60.11Q58.91 35.82 58.91 34.62V27.53"/><path d="M78.00 39.42H52.52Q52.16 39.42 52.16 39.06V38.70"/></g>
+                          <g><circle cx="44.60" cy="17.81" r="0.6"/><circle cx="35.96" cy="23.03" r="0.6"/><circle cx="30.29" cy="22.85" r="0.6"/><circle cx="27.32" cy="26.63" r="0.6"/><circle cx="34.61" cy="30.60" r="0.6"/><circle cx="38.50" cy="30.60" r="0.6"/><circle cx="51.08" cy="16.73" r="0.6"/><circle cx="63.50" cy="23.57" r="0.6"/><circle cx="73.22" cy="28.26" r="0.6"/><circle cx="67.28" cy="32.22" r="0.6"/><circle cx="58.91" cy="27.53" r="0.6"/><circle cx="52.16" cy="38.70" r="0.6"/></g>
+                        </svg>
+                        <span class="leader-label leader-label--l" style="right: 78.6%; top: 10.51%">Indicator lights</span>
+                        <span class="leader-label leader-label--l" style="right: 78.6%; top: 40.26%">High / low beam</span>
+                        <span class="leader-label leader-label--l" style="right: 78.6%; top: 49.65%">Auto (SAV) button</span>
+                        <span class="leader-label leader-label--l" style="right: 78.6%; top: 57.87%">Front brake</span>
+                        <span class="leader-label leader-label--l" style="right: 78.6%; top: 73.91%">Turn signals</span>
+                        <span class="leader-label leader-label--l" style="right: 78.6%; top: 81.74%">Horn</span>
+                        <span class="leader-label leader-label--r" style="left: 78.6%; top: 10.51%">Built-in breathalyzer</span>
+                        <span class="leader-label leader-label--r" style="left: 78.6%; top: 51.21%">Voice assistant</span>
+                        <span class="leader-label leader-label--r" style="left: 78.6%; top: 60.61%">Back brake</span>
+                        <span class="leader-label leader-label--r" style="left: 78.6%; top: 69.22%">Throttle, right grip only</span>
+                        <span class="leader-label leader-label--r" style="left: 78.6%; top: 77.83%">Power button</span>
+                        <span class="leader-label leader-label--r" style="left: 78.6%; top: 85.65%">SRS airbag</span>
+                      </div>
+                  </div>
+                </div>
+                <img class="meow-panel-sheet" src="assets/img/meow/build-2-screens.jpg"
+                     alt="Second-round screen sketches: welcome screens, main dashboard and mid-navigation variations, an emergency take-over, a destination search, and a breathalyzer result that leads to calling an emergency contact."
+                     width="1012" height="1458" loading="lazy" decoding="async">
+              </div>
+              <figcaption class="meow-panel-caption">Prototype 2: labelled cardboard + screen sketches</figcaption>
+            </figure>
+
+            <p class="meow-kicker">What we changed</p>
+            <ul class="next-grid">
+              <li class="card">
+                <h4 class="feature-title">A discreet sobriety check</h4>
+                <p>Eye tracking and palm-sweat sensors in the grips replaced the breathalyzer. Even a pass reminds Nina the test can’t confirm sobriety.</p>
+              </li>
+              <li class="card">
+                <h4 class="feature-title">A way out, not a lockout</h4>
+                <p>A failed check opens the app with “Call a friend” and “Find a ride”.</p>
+              </li>
+              <li class="card">
+                <h4 class="feature-title">Always knowing the mode</h4>
+                <p>Pink means Auto and blue means Manual, everywhere on the moped.</p>
+              </li>
+            </ul>
+          </section>
+
+        </div>
+      </section>
+
+      <section class="section" aria-labelledby="final-heading">
+        <h2 class="label reveal" id="final-heading">Final design</h2>
+
+        <div class="meow-finals">
+
+          <section class="meow-frame reveal">
+            <h3 class="feature-title">Dashboard</h3>
+            <div class="meow-frame-panel">
+              <div class="meow-screen">
+                <p><strong>Manual Journey</strong> The dashboard shows navigation and the upcoming instruction while Nina rides in manual mode.</p>
+                <div class="meow-grid meow-grid--dash" style="--cols: 4">
+                  <img src="assets/img/meow/final/dash-manual-1.webp" alt="Manual mode: Welcome, 0 mph." width="956" height="440" loading="lazy" decoding="async">
+                  <img src="assets/img/meow/final/dash-manual-2.webp" alt="Manual mode: Enter destination on app." width="956" height="440" loading="lazy" decoding="async">
+                  <img src="assets/img/meow/final/dash-manual-3.webp" alt="Manual mode: Journey confirmed to Tasty Noodle, accelerate to start the navigation." width="956" height="440" loading="lazy" decoding="async">
+                  <img src="assets/img/meow/final/dash-manual-4.webp" alt="Manual mode navigation at 25 mph: right turn in 20 feet onto Craig Street." width="956" height="440" loading="lazy" decoding="async">
+                </div>
+              </div>
+              <div class="meow-screen">
+                <p><strong>Autonomous Driving</strong> In auto mode, the dashboard adds trip progress. If the moped detects an obstacle it can’t handle, it asks Nina to take over.</p>
+                <div class="meow-grid meow-grid--dash" style="--cols: 4">
+                  <img src="assets/img/meow/final/dash-auto-1.webp" alt="Auto on: vehicle will now operate autonomously." width="956" height="440" loading="lazy" decoding="async">
+                  <img src="assets/img/meow/final/dash-auto-2.webp" alt="Auto mode navigation at 25 mph with a route line and 56 percent trip progress." width="956" height="440" loading="lazy" decoding="async">
+                  <img src="assets/img/meow/final/dash-auto-3.webp" alt="Slowing to a stop: get ready to put your feet down, stop in 30 feet." width="956" height="440" loading="lazy" decoding="async">
+                  <img src="assets/img/meow/final/dash-auto-4.webp" alt="Auto off: vehicle will now operate manually." width="956" height="440" loading="lazy" decoding="async">
+                  <img src="assets/img/meow/final/dash-auto-5.webp" alt="Emergency: please take over, brake to take over." width="956" height="440" loading="lazy" decoding="async" style="grid-column: 2">
+                </div>
+              </div>
+              <div class="meow-screen">
+                <p><strong>Night Safety Check</strong> Before a late-night ride, an eye-tracking test checks Nina’s blood alcohol content. If there’s a concern, the moped sends her to the app to arrange another way home.</p>
+                <div class="meow-grid meow-grid--dash" style="--cols: 5">
+                  <img src="assets/img/meow/final/dash-night-1.webp" alt="Night time safety: Welcome, complete two quick checks before starting your trip." width="956" height="440" loading="lazy" decoding="async">
+                  <img src="assets/img/meow/final/dash-night-2.webp" alt="Check 1 of 2: place and hold your hands on the handlebars." width="956" height="440" loading="lazy" decoding="async">
+                  <img src="assets/img/meow/final/dash-night-3.webp" alt="Check 2 of 2: eyes detected, look at the screen." width="956" height="440" loading="lazy" decoding="async">
+                  <img src="assets/img/meow/final/dash-night-4.webp" alt="Follow the dot with your eyes, 3 seconds left." width="956" height="440" loading="lazy" decoding="async">
+                  <img src="assets/img/meow/final/dash-night-5.webp" alt="Analyzing results." width="956" height="440" loading="lazy" decoding="async">
+                  <img src="assets/img/meow/final/dash-night-6.webp" alt="Check complete: Pass. If you feel impaired, do not ride." width="956" height="440" loading="lazy" decoding="async" style="grid-column: 3">
+                  <img src="assets/img/meow/final/dash-night-7.webp" alt="Check complete: Potential concern. Let us find another way home." width="956" height="440" loading="lazy" decoding="async" style="grid-column: 4">
+                  <img src="assets/img/meow/final/dash-night-8.webp" alt="Riding is disabled. Continue on your phone to arrange a ride." width="956" height="440" loading="lazy" decoding="async" style="grid-column: 5">
+                </div>
+              </div>
+            </div>
+          </section>
+
+          <section class="meow-frame reveal">
+            <h3 class="feature-title">Mobile app</h3>
+            <div class="meow-frame-panel">
+              <div class="meow-screen">
+                <p><strong>Destination and Route Planning</strong> Nina sets her destination in the app and chooses her route: the most efficient, the best-lit, or the simplest.</p>
+                <div class="meow-grid meow-grid--app" style="--cols: 7">
+                  <img src="assets/img/meow/final/app-route-1.webp" alt="App home: MEOW connected, 72 percent battery, Set Destination and Phone a Friend buttons." width="440" height="956" loading="lazy" decoding="async">
+                  <img src="assets/img/meow/final/app-route-2.webp" alt="Map overview with a destination search bar." width="440" height="956" loading="lazy" decoding="async">
+                  <img src="assets/img/meow/final/app-route-3.webp" alt="Destination search with recent and saved places." width="440" height="956" loading="lazy" decoding="async">
+                  <img src="assets/img/meow/final/app-route-4.webp" alt="Place details for Tasty Noodle with a Navigate button." width="440" height="956" loading="lazy" decoding="async">
+                  <img src="assets/img/meow/final/app-route-5.webp" alt="Choose your journey: Efficient, Night Time or Simplest." width="440" height="956" loading="lazy" decoding="async">
+                  <img src="assets/img/meow/final/app-route-6.webp" alt="Night Time route preview on the map with a Start button." width="440" height="956" loading="lazy" decoding="async">
+                  <img src="assets/img/meow/final/app-route-7.webp" alt="Connecting to the moped." width="440" height="956" loading="lazy" decoding="async">
+                </div>
+              </div>
+              <div class="meow-screen">
+                <p><strong>Safety and Phone a Friend</strong> Her emergency contacts are saved in the app, one tap away, along with in-app rides.</p>
+                <div class="meow-grid meow-grid--app" style="--cols: 7">
+                  <img src="assets/img/meow/final/app-phone-1.webp" alt="Lock screen notice: riding disabled, have a coupon to call a friend or get a ride home." width="440" height="956" loading="lazy" decoding="async">
+                  <img src="assets/img/meow/final/app-phone-2.webp" alt="Contacts list with favorites to call." width="440" height="956" loading="lazy" decoding="async">
+                  <img src="assets/img/meow/final/app-phone-3.webp" alt="A call in progress." width="440" height="956" loading="lazy" decoding="async">
+                </div>
+              </div>
+            </div>
+          </section>
+
+        </div>
+      </section>
+
+      <section class="section reveal" aria-labelledby="next-heading">
+        <h2 class="label" id="next-heading">What’s next</h2>
+        <ul class="next-grid">
+          <li class="card">
+            <h3 class="feature-title">Override, not lockout</h3>
+            <p>Help a rider who fails the check still get home, and handle false results, without taking away all control.</p>
+          </li>
+          <li class="card">
+            <h3 class="feature-title">Test with real riders</h3>
+            <p>Most of our testers were students without moped experience. Next, we’d test with people who actually ride home at night.</p>
+          </li>
+          <li class="card">
+            <h3 class="feature-title">More ways home</h3>
+            <p>Ride-share discounts after a failed check, plus night-out details like a mirror and a seat compartment.</p>
+          </li>
+        </ul>
+      </section>
+
+      <section class="section reveal" aria-labelledby="reflection-heading">
+        <h2 class="label" id="reflection-heading">Reflection</h2>
+        <div class="prose prose--wide">
+          <p>I learned the significance of repeated prototyping and testing throughout this project. We started with a bunch of sketches and storyboards, but we only found out what worked once people actually tried our rough prototypes. People twisted the handlebar the wrong way or swung the breathalyzer up instead of taking it off. It was humbling, but it showed me how much I was relying on what made sense to me as the designer.</p>
+          <p>I also find that designing for a specific persona was really interesting. I hadn't thought much about what people need when they're out late at night, and I learned that safety features for them have to feel discreet and respectful, not embarrassing. Next time, I'd like to test with people closer to that group.</p>
+          <p>The change that stuck with us most was our "drunk mode." At first we made a separate mode just for when Nina has been drinking. Through critique, we realized that asking someone who's impaired to recognize it and switch modes doesn't really work. So we tried to make the whole moped easy to use for someone who's impaired, which also made it easier for everyone else.</p>
+          <p>I was surprised by how much I learned from critique from other teams and visitors during the demo day. Some teams work on the same persona would provide ideas that they had been thinking about, and we learn from each other. The visitors brought professional eyes to out project and gave us new ideas to think about for the future iteration.</p>
+        </div>
+      </section>
+
+      <nav class="page-nav" aria-label="Project navigation">
+        <a class="page-nav-next" href="keep-pennsylvania-beautiful.html">
+          <span class="page-nav-eyebrow">Next project</span>
+          <span class="page-nav-name">Keep Pennsylvania Beautiful <span class="arrow" aria-hidden="true">→</span></span>
+        </a>
+      </nav>
+
+    </div>
+
+  </article>
+
+</main>
+
+<hr class="rule">
+
+<footer class="site-footer">
+  <div class="wrap">
+    <h2 class="visually-hidden">Footer</h2>
+    <div class="footer-line">
+      <span class="footer-sig">Emily Zhang, <span data-year>2026</span></span>
+      <div class="footer-nav">
+        <nav class="footer-links" aria-label="Contact">
+          <a class="footer-link" href="mailto:yunhanzh@andrew.cmu.edu">Email</a>
+          <a class="footer-link" href="https://www.linkedin.com/in/yunhan-zhang-52885b339" target="_blank" rel="noopener">Linkedin</a>
+        </nav>
+        <a class="footer-link footer-top" href="#top">Back to top <span class="arrow" aria-hidden="true">↑</span></a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script src="assets/js/main.js" defer></script>
+</body>
+</html>

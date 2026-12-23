@@ -9,7 +9,8 @@
 <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png?v=2">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Source+Sans+3:wght@400&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+<link rel="preload" href="assets/fonts/PuffHand-Regular.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="assets/css/style.css">
 </head>
 <body class="case-study">
@@ -26,7 +27,7 @@
     <div class="nav-group">
       <a class="nav-link" href="index.html#work" data-nav="work" aria-current="true">Work</a>
       <a class="nav-link" href="about.html">About</a>
-      <a class="nav-link" href="assets/resume/emily-zhang-resume.pdf" target="_blank" rel="noopener">Resume</a>
+      <a class="nav-link" href="assets/resume/emily-zhang-resume.pdf?v=2027" target="_blank" rel="noopener">Resume</a>
     </div>
   </nav>
 </header>
@@ -36,8 +37,10 @@
   <article>
 
     <header class="page-head wrap">
-      <p class="eyebrow">Self-directed project · Team of 4 · 6 hours</p>
-      <h1 class="page-title">Puffolio</h1>
+      <h1 class="page-title page-title--puff">
+        Puffolio
+        <img class="title-icon" src="assets/img/puffolio-app-icon.png" alt="" width="240" height="240" decoding="async">
+      </h1>
 
       <dl class="meta meta-band">
         <div>
@@ -67,16 +70,16 @@
           <h2 class="label">Context</h2>
           <div class="prose">
             <p>
-              Puffolio is an iPhone app that builds a daily drawing habit. Every day
-              you get one prompt and a short timer, sketch it on any paper, and scan it
-              in. Puff, a pufferfish mascot, tells you what you did well, and your
-              sketch lands in a feed with your friends’ takes on the same prompt.
+              Puffolio is an iPhone app for people who keep meaning to draw. Every day
+              you get one prompt and a short timer. You sketch on whatever paper is
+              nearby, scan it in, and Puff, a pufferfish, tells you what you did well.
+              Then your sketch joins your friends’ takes on the same prompt.
             </p>
             <p>
-              This was a self-directed project. Four of us, as team O Deer, designed
-              and built it within six hours: we drew a typeface, rigged a mascot with
-              nineteen expressions, and shipped a working app to our own phones. I
-              built the pitch deck and shaped the story we told with it.
+              Four of us built it as team O Deer, in six hours. It was a self-directed
+              project: we drew our own typeface, rigged a mascot with nineteen
+              expressions, and got a working app onto our own phones. I made the pitch
+              deck and shaped the story we told the judges.
             </p>
           </div>
         </section>
@@ -84,32 +87,74 @@
         <div class="intro-col">
           <section class="section reveal">
             <h2 class="label">The problem</h2>
-            <div class="prose">
-              <p>
-                Almost everyone says they wish they drew more, and almost nobody does.
-                A blank page gives you no reason to start today. Art communities rank,
-                score and compare, so one harsh comment is enough for a beginner to
-                stop posting. And sketches scatter across notebooks and camera rolls,
-                so the improvement is real but you never see it.
-              </p>
-            </div>
-          </section>
-
-          <section class="section reveal">
-            <h2 class="label">Design goals</h2>
-            <div class="prose">
-              <p>
-                We kept three words in front of us: easy, quirky, feels improvement.
-                Every feature was judged by whether it makes someone more likely to
-                come back tomorrow, not by whether it makes them better today. So the
-                app never grades, never punishes a missed day, and never shows a
-                sketch to strangers.
-              </p>
-            </div>
+            <p class="problem-lead">Drawing apps are built to judge you. That’s exactly why people stop.</p>
+            <ul class="bullets">
+              <li><strong>Blank page, no reason.</strong> Wanting to draw isn’t a plan. With no prompt and no deadline, tomorrow always feels like a better day to start.</li>
+              <li><strong>Critique that stings.</strong> Art communities rank, score and compare. One harsh thread, and a beginner quietly never posts again.</li>
+              <li><strong>No sense of progress.</strong> Sketches scatter across notebooks and camera rolls. You are getting better; you just never see it.</li>
+            </ul>
           </section>
         </div>
 
       </div>
+
+      <section class="section reveal" aria-labelledby="rules-heading">
+        <h2 class="label" id="rules-heading">Four rules we refuse to break</h2>
+        <div class="prose prose--wide rules-intro">
+          <p>
+            Every feature had to bring people back tomorrow, not make them better
+            today, so we checked every screen against four rules.
+          </p>
+        </div>
+
+        <ul class="rule-cards">
+          <li class="card">
+            <h3 class="feature-title">Positivity first</h3>
+            <p>
+              Puff’s feedback is always two things you nailed and one thing to try.
+              Friends react with a fixed set of warm emoji: no comments, no like
+              counts, no ranking.
+            </p>
+          </li>
+          <li class="card">
+            <h3 class="feature-title">Post before you peek</h3>
+            <p>Friends’ sketches stay locked until you post today’s.</p>
+          </li>
+          <li class="card">
+            <h3 class="feature-title">Never punish</h3>
+            <p>A streak freeze covers a missed day. Going over the timer still counts.</p>
+          </li>
+          <li class="card">
+            <h3 class="feature-title">Friends only</h3>
+            <p>Sketches are never shown to strangers. No public gallery, no discovery.</p>
+          </li>
+        </ul>
+      </section>
+
+      <section class="section reveal" aria-labelledby="loop-heading">
+        <h2 class="label" id="loop-heading">The daily loop</h2>
+<div class="loop">
+          <svg class="loop-ring" viewBox="0 0 100 100" aria-hidden="true" focusable="false">
+            <path class="loop-path" d="M50 10 A40 40 0 1 1 15.36 30" />
+            <g class="loop-arrows">
+              <path d="M48.9 8.6 L51.1 10 L48.9 11.4" transform="rotate(30 50 50)" />
+              <path d="M48.9 8.6 L51.1 10 L48.9 11.4" transform="rotate(90 50 50)" />
+              <path d="M48.9 8.6 L51.1 10 L48.9 11.4" transform="rotate(150 50 50)" />
+              <path d="M48.9 8.6 L51.1 10 L48.9 11.4" transform="rotate(210 50 50)" />
+              <path d="M48.9 8.6 L51.1 10 L48.9 11.4" transform="rotate(270 50 50)" />
+            </g>
+          </svg>
+          <p class="loop-note">Six steps, about five minutes a day.</p>
+          <ol class="loop-steps">
+            <li style="--i: 0">Get a prompt</li>
+            <li style="--i: 1">Sketch on paper</li>
+            <li style="--i: 2">Beat the clock</li>
+            <li style="--i: 3">Streak up</li>
+            <li style="--i: 4">Puff’s feedback</li>
+            <li style="--i: 5">The feed</li>
+          </ol>
+        </div>
+      </section>
 
       <section class="section" aria-labelledby="features-heading">
         <h2 class="label reveal" id="features-heading">Features</h2>
@@ -302,10 +347,28 @@
         </div>
       </section>
 
+      <section class="section reveal" aria-labelledby="next-heading">
+        <h2 class="label" id="next-heading">What’s next</h2>
+        <ul class="next-grid">
+          <li class="card">
+            <h3 class="feature-title">Draw Together</h3>
+            <p>Live shared prompts, so you and a friend can sketch the same thing at the same time.</p>
+          </li>
+          <li class="card">
+            <h3 class="feature-title">Speed Sketches and Sketch-a-thons</h3>
+            <p>Short timed rounds and longer events, to shake up the routine before it gets stale.</p>
+          </li>
+          <li class="card">
+            <h3 class="feature-title">Your Year in Sketches</h3>
+            <p>The archive, wrapped up: the clearest way to feel a year of getting better.</p>
+          </li>
+        </ul>
+      </section>
+
       <nav class="page-nav" aria-label="Project navigation">
-        <a class="page-nav-next" href="wait-room.html">
+        <a class="page-nav-next" href="meow.html">
           <span class="page-nav-eyebrow">Next project</span>
-          <span class="page-nav-name">Wait Room <span class="arrow" aria-hidden="true">→</span></span>
+          <span class="page-nav-name">MEOW <span class="arrow" aria-hidden="true">→</span></span>
         </a>
       </nav>
 

@@ -16,7 +16,7 @@
   --olive:      #CFCCAD;  /* project card panels */
   --lime:       #E8F19A;  /* image panels on case-study pages */
   --rule:       #C9C6B4;  /* hairlines and borders */
-  --blue:       #2F6EB9;  /* the home hero's tagline, sampled from the sketch */
+  --field-drab: #6B5917;  /* "Field drab" olive: the home tagline, the "hi!" bubble, card panels */
 
   /* Type */
   /* TWO FACES, following ziaoh.com's system exactly.
@@ -278,9 +278,9 @@ ul, ol { list-style: none; padding: 0; }
    centre and almost vertically. Line, circle and text are one SVG whose units are
    fractions of her width (viewBox 0 0 100 78.2: x 50, y 25 is her mouth), so the
    line always starts on the mouth and ends on the circle whatever the screen size.
-   It wears the site's own vocabulary: the thin blue outline of the tag pills, the
+   It wears the site's own vocabulary: the thin olive outline of the tag pills, the
    lighter warm cream as the fill, the display serif italic used for small human
-   notes, in the tagline's blue. On hover the line draws itself out from her mouth,
+   notes, in the tagline's olive. On hover the line draws itself out from her mouth,
    then the circle springs open at its end. Decorative: the wrapper is aria-hidden. */
 .hero-hi {
   position: absolute;
@@ -293,7 +293,7 @@ ul, ol { list-style: none; padding: 0; }
 }
 .hero-hi-line {
   fill: none;
-  stroke: var(--blue);
+  stroke: var(--field-drab);
   stroke-width: 1.2;
   stroke-linecap: round;
   stroke-dasharray: 1 2;    /* pathLength is 1: one dash as long as the whole line */
@@ -311,14 +311,14 @@ ul, ol { list-style: none; padding: 0; }
 }
 .hero-hi-bubble circle {
   fill: var(--cream-warm);
-  stroke: var(--blue);
+  stroke: var(--field-drab);
   stroke-width: 1.2;
 }
 .hero-hi-bubble text {
   font-family: var(--font-display);
   font-style: italic;
   font-size: 15px;          /* user units, so it scales with her: ~22px at 1440 */
-  fill: var(--blue);
+  fill: var(--field-drab);
 }
 .hero-figure-wrap:hover .hero-hi-line {
   stroke-dashoffset: 0;
@@ -360,7 +360,7 @@ ul, ol { list-style: none; padding: 0; }
 }
 @keyframes rise { to { opacity: 1; transform: none; } }
 
-/* design . product . fine arts — in the sketch's blue, the only blue on the page */
+/* design . product . fine arts — in Field drab olive, the only olive text on the page */
 .hero-tagline {
   display: flex;
   flex-wrap: wrap;
@@ -368,11 +368,11 @@ ul, ol { list-style: none; padding: 0; }
   align-items: baseline;
   gap: 0 clamp(0.6rem, 1.4vw, 1.25rem);
   margin-top: clamp(0.35rem, 1vw, 0.9rem);
-  font-size: clamp(1.125rem, 1.9vw, 1.75rem);
+  font-size: clamp(1rem, 1.6vw, 1.5rem);
   font-weight: 500;
   line-height: 1.3;
   letter-spacing: 0.01em;
-  color: var(--blue);
+  color: var(--field-drab);
   opacity: 0;
   animation: rise 0.85s var(--ease) 0.55s forwards;
   transform: translateY(0.5em);
@@ -413,7 +413,7 @@ ul, ol { list-style: none; padding: 0; }
    "Human - Computer"; pull the sides in */
 .hero-lead .hy { margin-inline: -0.14em; }
 
-/* "Selected work ↓": the one-click route from the opening straight to the
+/* "↓": the one-click route from the opening straight to the
    projects. It arrives after the title has finished rising, and the arrow bobs
    gently so it reads as something to press. */
 .scroll-cue {
@@ -591,31 +591,10 @@ ul, ol { list-style: none; padding: 0; }
 }
 .project:hover .tag, .project:focus-within .tag { background: var(--red); color: var(--cream); }
 
-/* "View case study →" — a text link in the nav's voice rather than a filled
-   button: three solid buttons in a stack would outweigh the work itself. */
-.project-cta {
-  position: relative;
-  margin-top: 0.4rem;
-  padding-bottom: 3px;
-  font-size: var(--fs-nav);
-  letter-spacing: 0.11em;
-  text-transform: uppercase;
-  color: var(--ink);
-  transition: color 0.28s var(--ease);
-}
-.project-cta .arrow { display: inline-block; transition: transform 0.4s var(--ease); }
-.project-cta::after {
-  content: ""; position: absolute; left: 0; bottom: 0;
-  width: 100%; height: 1.5px; background: var(--red);
-  transform: scaleX(0); transform-origin: 100% 50%;
-  transition: transform 0.42s var(--ease);
-}
-.project:hover .project-cta, .project:focus-within .project-cta { color: var(--red); }
-.project:hover .project-cta::after, .project:focus-within .project-cta::after { transform: scaleX(1); transform-origin: 0 50%; }
-.project:hover .project-cta .arrow, .project:focus-within .project-cta .arrow { transform: translateX(5px); }
 
 /* ---------- 8. Page head (inner pages) ---------- */
 .page-head {
+  --band-gap: clamp(1.25rem, 2.6vw, 2rem);   /* title -> meta band; the standing rabbit uses it too */
   position: relative;   /* anchors the nudges */
   padding: clamp(2rem, 5vw, 4rem) 0 clamp(1.5rem, 3vw, 2.5rem);
 }
@@ -672,11 +651,12 @@ ul, ol { list-style: none; padding: 0; }
 
 /* 1 — hangs over the very top of the page, scratching the back of its head */
 /* stands on the top edge of the screen: its layer is anchored to the document
-   top, so top:0 puts the rabbit's own top exactly on the page edge */
+   top, so top:0 puts the rabbit's own top exactly on the page edge. It hangs over
+   the empty stretch right of the meta band, well short of the Work link. */
 .nudge--scratch {
   --rot: -3deg;
   width: clamp(3.375rem, 5.2vw, 4.625rem);
-  top: 0; left: 31%;
+  top: 0; left: 59%;
   animation-delay: 0.3s;
 }
 .nudge--scratch .rig-arm {
@@ -694,12 +674,20 @@ ul, ol { list-style: none; padding: 0; }
 }
 
 /* 2 — furious: elbows pump, and the anger mark throbs on the offbeat */
-/* 2 — stands on top of the lime band. Anchored to the band itself so its feet
-   stay on the edge at every width. */
+/* 2 — stands on top of the lime band, just after the "Wait Room" title. It lives
+   inside the title (which shrinks to the width of its words), so left:100% puts
+   it right after the last letter whatever the title's size, and dropping it by
+   the band's top margin puts its feet on the band. */
+.page-title--nudge {
+  position: relative;
+  width: fit-content;
+}
 .nudge--fume {
   --rot: 2deg;
   width: clamp(3.25rem, 5vw, 4.375rem);
-  bottom: 100%; left: 56%;
+  left: 100%;
+  margin-left: clamp(0.5rem, 1.5vw, 1.25rem);
+  bottom: calc(-1 * var(--band-gap));
   --shift: 4%;              /* its own feet overlap the band's edge */
   animation-delay: 1.5s;
 }
@@ -736,13 +724,14 @@ ul, ol { list-style: none; padding: 0; }
 .nudge--wave {
   --rot: -7deg;
   width: clamp(5rem, 7.4vw, 7rem);
-  /* stands on the right edge of the screen. Its containing block is the band,
-     which is --wrap wide and centred, so this reaches back out to the viewport:
-     half the difference between the band and the window. */
+  /* stands on the right edge of the screen. Its containing block is the page
+     header, which is --wrap wide and centred and ends where the band ends, so
+     top:100% is the band's bottom and this reaches back out to the viewport:
+     half the difference between the header and the window. */
   top: 100%;
   /* +0.5vw pulls it back by the width its -7deg rotation adds to the bounding
      box, so it sits flush without tripping horizontal page overflow */
-  right: calc((var(--wrap) - 100vw) / 2 + 0.5vw);
+  right: calc((var(--wrap) - 100vw) / 2 + 0.5vw + 2px);
   --shift: 8%;
   animation-delay: 2.7s;
 }
@@ -759,23 +748,43 @@ ul, ol { list-style: none; padding: 0; }
   92%           { transform: rotate(-4deg); }
 }
 
-/* the meta strip sits on a lime band, as in the mockup.
+/* the meta strip sits on a lime band. Inside it the four facts read left to right
+   like a credits line: each column only as wide as its content, packed from the
+   left with a generous gap, a small spaced red label over a semibold value. The
+   band itself shrinks to fit, so it ends just after the last column.
    Doubled class beats the max-width on .meta, which is declared after this. */
 .meta.meta-band {
   position: relative;   /* anchors the two rabbits that belong to the band */
   background: var(--lime);
   border-radius: 6px;
-  padding: clamp(1.1rem, 2.2vw, 1.6rem) clamp(1.1rem, 2.2vw, 1.75rem);
-  max-width: none;
-  margin-top: clamp(1.25rem, 2.6vw, 2rem);
-  /* four equal shares of the panel, each one centred in its own share, so the
-     row reads as evenly distributed rather than crowded to the left */
-  grid-template-columns: repeat(4, minmax(0, 1fr));
-  justify-items: center;
-  text-align: center;
-  gap: clamp(1rem, 2vw, 1.75rem);
+  padding: clamp(1.25rem, 2.4vw, 1.75rem) clamp(1.25rem, 2.6vw, 2.25rem);
+  width: fit-content;    /* the band ends where its last column of text ends */
+  max-width: 100%;
+  margin-top: var(--band-gap);
+  grid-template-columns: repeat(4, auto);
+  justify-content: start;
+  justify-items: start;
+  text-align: left;
+  gap: 1.25rem clamp(2rem, 4.5vw, 4.5rem);
 }
-.meta.meta-band dd { text-align: center; }
+.meta.meta-band dt {
+  margin-bottom: 0.45rem;
+  letter-spacing: 0.12em;
+}
+.meta.meta-band dd {
+  font-size: var(--cs-body, 1.0625rem);   /* body size; the weight sets it apart */
+  font-weight: 600;
+  line-height: 1.4;
+  color: var(--ink);
+}
+/* narrower screens: two facts per row, then one — the doubled class above outranks
+   the plain .meta breakpoints, so the band carries its own */
+@media (max-width: 900px) {
+  .meta.meta-band { grid-template-columns: repeat(2, auto); }
+}
+@media (max-width: 460px) {
+  .meta.meta-band { grid-template-columns: 1fr; }
+}
 
 .page-title {
   text-wrap: balance;
@@ -1217,6 +1226,122 @@ ul, ol { list-style: none; padding: 0; }
   .process { grid-template-columns: 1fr; }
 }
 
+/* --- Puffolio: problem lead, product rules, daily loop, what's next --------- */
+/* the problem's one-line thesis, in the display face above its three reasons */
+.problem-lead {
+  font-family: var(--font-display);
+  font-size: clamp(1.3125rem, 1.7vw, 1.5rem);
+  line-height: 1.3;
+  text-wrap: balance;
+  margin-bottom: 1.1rem;
+}
+.bullets strong { font-weight: 600; }
+
+/* One card, used for every card on the page (the rules and What's next): a solid
+   Field drab olive panel with no border. Red and ink would sink into the olive, so
+   the text flips to the site's light colours: lime titles, cream body. */
+.rule-cards {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: clamp(0.85rem, 1.6vw, 1.25rem);
+  margin-top: var(--gap-head, 1.5rem);
+}
+.card {
+  padding: clamp(1.25rem, 2.4vw, 2rem);
+  border-radius: 10px;
+  background: var(--field-drab);
+}
+.card .feature-title { margin-bottom: 0.45rem; color: var(--lime); }
+.card p {
+  color: var(--cream);
+  font-size: var(--cs-body, 1.0625rem);
+  line-height: 1.6;
+  text-wrap: balance;   /* even lines, so no short leftover line at the end */
+}
+
+/* The daily loop is drawn as a loop: six lime pills around a ring, with small red
+   chevrons between them showing the direction, and the summary in the middle. The
+   ring stops at the last step: the feed does not lead back into the next prompt. Each
+   pill is placed by turning out from the centre (60deg per step, from the top) and
+   turning back, so its text stays level. */
+.loop {
+  --loop-size: clamp(20rem, 34vw, 28rem);
+  --loop-r: calc(var(--loop-size) * 0.4);   /* matches the ring's r=40 of 100 */
+  position: relative;
+  width: var(--loop-size);
+  aspect-ratio: 1;
+  margin: clamp(0.5rem, 1.5vw, 1rem) auto 0;
+}
+.loop-ring {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  overflow: visible;
+}
+.loop-ring .loop-path {
+  fill: none;
+  stroke: var(--rule);
+  stroke-width: 1;
+  vector-effect: non-scaling-stroke;
+}
+.loop-arrows path {
+  fill: none;
+  stroke: var(--red);
+  stroke-width: 1.5;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  vector-effect: non-scaling-stroke;
+}
+.loop-note {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  translate: -50% -50%;
+  width: 50%;
+  text-align: center;
+  font-family: var(--font-display);
+  font-size: var(--cs-h3, 1.375rem);
+  line-height: 1.25;
+  text-wrap: balance;
+  color: var(--ink-soft);
+}
+.loop-steps li {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform:
+    translate(-50%, -50%)
+    rotate(calc(var(--i) * 60deg))
+    translateY(calc(-1 * var(--loop-r)))
+    rotate(calc(var(--i) * -60deg));
+  padding: 0.55rem 1.35rem;
+  border-radius: 999px;
+  background: var(--lime);
+  font-size: var(--cs-body, 1.0625rem);
+  line-height: 1.3;
+  white-space: nowrap;
+  color: var(--ink);
+}
+
+/* what's next: three short ideas, in the same card as the rules */
+.next-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: clamp(0.85rem, 1.6vw, 1.25rem);
+}
+
+@media (max-width: 760px) {
+  .rule-cards { grid-template-columns: 1fr; }
+  .next-grid { grid-template-columns: 1fr; }
+}
+@media (max-width: 560px) {
+  /* a phone keeps the ring, just tighter: the side pills must stay on screen */
+  .loop { --loop-size: min(78vw, 20rem); --loop-r: calc(var(--loop-size) * 0.4); }
+  .loop-steps li { padding: 0.45rem 0.9rem; font-size: 0.9375rem; }
+  .loop-note { font-size: 1.125rem; }
+}
+
 /* ---------- 10. Feature blocks (alternating image / text) ---------- */
 .features {
   display: grid;
@@ -1413,6 +1538,23 @@ ul, ol { list-style: none; padding: 0; }
   src: url("../fonts/PuffHandInlay-Regular.woff2") format("woff2");
   font-display: swap;
 }
+/* Puffolio's page title is set in the team's own typeface, in Puff's ink, with the
+   app icon beside it — the way the app introduces itself on its own cover. */
+.case-study .page-title--puff {
+  display: flex;
+  align-items: center;
+  gap: 0.35em;
+  font-family: "Puff Hand", var(--font-display);
+  font-size: clamp(2.5rem, 4.2vw, 3.75rem);
+  line-height: 1;
+  letter-spacing: 0;
+  color: #1A1A1A;
+}
+.title-icon {
+  flex: none;
+  width: 1.05em;
+  height: 1.05em;
+}
 @font-palette-values --puff-blush {
   font-family: "Puff Hand Inlay";
   base-palette: 1;
@@ -1507,6 +1649,266 @@ ul, ol { list-style: none; padding: 0; }
   letter-spacing: 0.02em;     /* small sizes get POSITIVE tracking */
   color: var(--ink-soft);
   margin-top: 0.9rem;
+}
+
+/* --- MEOW (semi-autonomous moped) ------------------------------------------
+   Built from the pieces the other case studies already use: the olive .card, the
+   lime .process-pill and its hairline rail, .archive plates, .bullets and lime
+   panels. The one new piece is the annotated prototype, drawn the way the FigJam
+   board labels it: names in the side margins, a grey elbow line to a dot. */
+/* the subtitle wears the title's own type: same face, size, colour */
+.case-study .page-subtitle {
+  font-family: var(--font-display);
+  font-size: var(--cs-title);
+  font-weight: 400;
+  line-height: 1.1;
+  letter-spacing: -0.025em;
+  color: var(--red);
+  text-wrap: balance;
+}
+
+/* one column, like the reference: Context, the model centred under it, then the
+   problem and its three cards in a row */
+.meow-hero { width: min(100%, 36rem); margin: var(--gap-head, 1.5rem) auto 0; }
+.meow-hero img { width: 100%; height: auto; display: block; border-radius: 10px; }
+
+.meow-problem-cards { margin-top: var(--gap-head, 1.5rem); }
+
+/* the numbered process steps, centred, joined by the KPB rail's hairline */
+.meow-steps {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  row-gap: 0.6rem;
+  margin-bottom: var(--gap-minor, 3rem);
+}
+.meow-steps li { display: flex; align-items: center; }
+.meow-steps li + li::before {
+  content: "";
+  width: clamp(0.85rem, 2.2vw, 2rem);
+  margin: 0 0.45rem;
+  border-top: 1px solid var(--rule);
+}
+/* card text runs to the same margin on both sides: fill each line, and only keep a
+   lone word off the last one (balance broke lines early, leaving a ragged right gap) */
+.case-meow .card p,
+.case-meow .card .feature-title,
+.case-wait .card p,
+.case-wait .card .feature-title { text-wrap: pretty; }
+
+/* the step pills read at body size */
+.case-study .meow-steps .process-pill { font-size: var(--cs-body); text-transform: none; letter-spacing: 0; padding: 0.4rem 1.1rem; }
+/* shorter joins, so all six still fit on one line at body size */
+.meow-steps li + li::before { width: clamp(0.6rem, 1.5vw, 2rem); margin: 0 0.35rem; }
+.meow-step-num {
+  font-weight: 600;
+  color: var(--field-drab);
+  margin-right: 0.55em;
+  letter-spacing: 0;
+}
+
+/* the step headings carry the same number as their pill */
+.meow-head-num { margin-right: 0.45em; font-variant-numeric: lining-nums; }
+
+/* each step: heading, words, then a smaller plate underneath, all on the left */
+.meow-blocks { display: grid; gap: var(--gap-minor, 3rem); }
+.meow-blocks > * { min-width: 0; }
+.meow-block > * + * { margin-top: 0.9rem; }
+.meow-block > .feature-title + * { margin-top: 0; }
+.meow-block .prose p + p { margin-top: 0.9em; }
+.meow-block > .bullets { max-width: 92ch; }
+.meow-figure { width: min(100%, 34rem); }
+/* steps with a plate: heading on top, words on the left, the plate on the right */
+.meow-block--split {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 0.85fr);
+  gap: 0 clamp(2rem, 4.5vw, 4rem);
+  align-items: start;
+}
+.meow-block--split > .feature-title { grid-column: 1 / -1; }
+.meow-block.meow-block--split > .meow-figure { width: 100%; margin-top: 0; }
+.meow-text > * + * { margin-top: 0.9rem; }
+/* every other step swaps sides, so the plates zigzag down the page */
+.meow-block--flip { grid-template-columns: minmax(0, 0.85fr) minmax(0, 1fr); }
+.meow-block--flip > .meow-text { grid-column: 2; grid-row: 2; }
+.meow-block--flip > .meow-figure { grid-column: 1; grid-row: 2; }
+.meow-block > .meow-figure,
+.meow-block > .meow-panel { margin-top: var(--gap-head, 1.5rem); }
+
+.meow-cols {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: var(--gap-head, 1.5rem) clamp(2rem, 4.5vw, 4rem);
+  align-items: start;
+}
+.meow-cols .prose + .numbered { margin-top: 0.9rem; }
+
+/* one lime panel per prototype; round 2 holds the console and its screens together */
+.meow-panel {
+  background: var(--lime);
+  border-radius: 10px;
+  padding: clamp(1rem, 2.4vw, 2rem);
+}
+.meow-panel-pair {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 0.3fr);
+  gap: clamp(1rem, 2.4vw, 2rem);
+  align-items: center;
+}
+.meow-panel-sheet { width: 100%; height: auto; display: block; border-radius: 4px; }
+.meow-panel-caption {
+  margin-top: 0.85rem;
+  text-align: center;
+  font-size: var(--fs-small);
+  color: var(--ink-soft);
+}
+
+/* the annotated prototype */
+.leader-stage { position: relative; }
+.leader-stage img { position: absolute; height: auto; display: block; }
+.leader-lines { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; }
+.leader-lines path { stroke: var(--ink-soft); stroke-width: 1.25px; vector-effect: non-scaling-stroke; }
+.leader-lines circle { fill: var(--ink-soft); }
+.leader-label {
+  position: absolute;
+  translate: 0 -50%;
+  max-width: 21.5%;
+  font-size: 0.875rem;
+  line-height: 1.25;
+  color: var(--ink);
+  text-wrap: balance;
+}
+.leader-label--l { text-align: right; }
+.leader-hint { display: none; }
+
+.meow-kicker {
+  font-size: var(--cs-label, 0.8125rem);
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--red);
+}
+.meow-block > .meow-kicker { margin-top: var(--gap-head, 1.5rem); }
+
+/* final design: one frame for the dashboard, one for the app */
+.meow-finals { display: grid; gap: clamp(1rem, 2vw, 1.75rem); }
+.meow-frame {
+  border: 1px solid var(--rule);
+  padding: clamp(1.25rem, 2.6vw, 2.25rem);
+}
+.meow-frame-panel {
+  background: var(--lime);
+  border-radius: 10px;
+  padding: clamp(1rem, 2.4vw, 2rem);
+  display: grid;
+  gap: clamp(1.25rem, 2.6vw, 2rem);
+}
+.meow-screen p {
+  font-size: var(--cs-small, 1rem);
+  line-height: 1.5;
+  margin-bottom: 0.65rem;
+  text-wrap: pretty;
+}
+.meow-screen p strong { margin-right: 0.35em; }
+/* each frame sits where the deck puts it: the same column count per row, gaps in
+   the same proportion, the follow-up frames under the column they belong to */
+.meow-grid {
+  display: grid;
+  grid-template-columns: repeat(var(--cols), minmax(0, 1fr));
+  gap: clamp(0.75rem, 2.2vw, 1.75rem) clamp(0.6rem, 1.8vw, 1.5rem);
+  align-items: start;
+}
+.meow-grid img { width: 100%; height: auto; display: block; }
+
+@media (max-width: 1100px) {
+  .meow-panel-pair { grid-template-columns: minmax(0, 1fr); }
+  .meow-panel-sheet { width: min(100%, 22rem); margin-inline: auto; }
+}
+@media (max-width: 760px) {
+  .meow-cols { grid-template-columns: 1fr; }
+  .meow-grid--dash { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .meow-grid--app { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .meow-grid img { grid-column: auto !important; }
+  .meow-block--split { grid-template-columns: minmax(0, 1fr); }
+  .meow-block--flip > .meow-text,
+  .meow-block--flip > .meow-figure { grid-column: auto; grid-row: auto; }
+  .meow-block.meow-block--split > .meow-figure { margin-top: var(--gap-head, 1.5rem); }
+  /* wrapped rows would start on a stray connector, so pills just sit side by side */
+  .meow-steps { gap: 0.5rem; }
+  .meow-steps li + li::before { display: none; }
+  /* labels need room: the drawing keeps a readable width and scrolls sideways */
+  .leader-scroll { overflow-x: auto; -webkit-overflow-scrolling: touch; }
+  .leader-wrap { min-width: 50rem; }
+  .leader-hint {
+    display: block;
+    position: sticky;
+    left: 0;
+    font-size: var(--fs-small);
+    color: var(--ink-soft);
+    margin-bottom: 0.5rem;
+  }
+}
+
+/* ---------- Wait Room ---------- */
+/* design goals: four points side by side, running the full width of the page */
+.wr-goal-cards {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: clamp(0.85rem, 1.6vw, 1.25rem);
+}
+/* the deck's closing line, under the goals it sums up: one line on desktop */
+.wr-slogan {
+  margin-top: var(--gap-minor, 2.5rem);
+  font-family: var(--font-display);
+  /* as large as the section heading, but shrinks with the page so it stays on one
+     line on desktop; on phones it stops at h3 size and wraps evenly instead */
+  font-size: max(var(--cs-h3, 1.375rem), min(var(--cs-h2, 2rem), 2.3vw));
+  text-wrap: balance;
+  line-height: 1.25;
+  letter-spacing: -0.01em;
+  color: var(--ink);
+}
+
+/* our users: centred text, each card with its mascot perched on an edge, as on
+   the deck's slide but smaller. Decorative only; the text says who they are. */
+.wr-users { margin-top: calc(var(--gap-head, 1.5rem) + 3rem); }   /* room for the ears */
+.wr-user { position: relative; text-align: center; }
+.wr-mascot { position: absolute; height: auto; pointer-events: none; }
+.wr-user--host .wr-mascot        { width: clamp(3.6rem, 5.2vw, 4.75rem); top: -3.4rem; right: 0.4rem; }
+.wr-user--responsible .wr-mascot { width: clamp(3.8rem, 5.6vw, 5.1rem); bottom: -3.6rem; right: -0.9rem; }
+/* the cat is drawn semi-transparent, so it stands fully on top of the card:
+   over the olive its feet went muddy */
+.wr-user--late .wr-mascot        { width: clamp(3.4rem, 4.8vw, 4.4rem); bottom: calc(100% - 2px); right: 0.6rem; }
+
+/* what makes this different: the deck's comparison rows, on hairlines */
+.wr-compare { margin-top: var(--gap-head, 1.5rem); border-top: 1px solid var(--rule); }
+.wr-compare > div {
+  display: grid;
+  grid-template-columns: minmax(10rem, 0.35fr) 1fr;
+  gap: 0.5rem clamp(1.5rem, 3vw, 3rem);
+  align-items: baseline;
+  padding: 1rem 0;
+  border-bottom: 1px solid var(--rule);
+}
+.wr-compare dt {
+  font-family: var(--font-display);
+  font-size: var(--cs-h3, 1.375rem);
+  color: var(--ink);
+}
+.wr-compare dd { margin: 0; font-size: var(--cs-body, 1.0625rem); color: var(--ink); text-wrap: pretty; }
+
+@media (max-width: 1100px) {
+  .wr-goal-cards { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 760px) {
+  /* stacked cards need room between them for the mascots that hang off an edge */
+  .wr-users { row-gap: 4.75rem; }
+  /* bottom-left here, so it never meets the late guest perched on the next card */
+  .wr-user--responsible .wr-mascot { right: auto; left: 0.6rem; }
+}
+@media (max-width: 560px) {
+  .wr-goal-cards { grid-template-columns: 1fr; }
+  .wr-compare > div { grid-template-columns: 1fr; }
 }
 
 /* ---------- 11. Placeholder styling ---------- */
@@ -1799,6 +2201,11 @@ ul, ol { list-style: none; padding: 0; }
 
 }
 
+@media (max-width: 1100px) {
+  /* the nav takes a bigger share of a narrower window, so step back to keep the gap */
+  .nudge--scratch { left: 44%; }
+}
+
 @media (max-width: 640px) {
   /* these two hang off the lime band's top and right edges, which on a phone
      puts them over the title and past the viewport — no room, so they sit out */
@@ -1877,13 +2284,11 @@ ul, ol { list-style: none; padding: 0; }
 .case-study .bullets li,
 .case-study .numbered li,
 .case-study .feature-body p,
-.case-study .meta dd,
 .case-study .pi-name,
 .case-study .one-line { font-size: var(--cs-body); }
 .case-study .bullets li,
 .case-study .numbered li { line-height: 1.55; }
 .case-study .feature-body p { line-height: 1.6; }
-.case-study .meta dd { line-height: 1.45; }
 
 /* the one-liner used to shrink below body size to avoid wrapping: backwards. It wraps. */
 .case-study .one-line { white-space: normal; }

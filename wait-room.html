@@ -9,10 +9,10 @@
 <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png?v=2">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Source+Sans+3:wght@400&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/css/style.css">
 </head>
-<body class="case-study">
+<body class="case-study case-wait">
 
 <div class="progress" aria-hidden="true"></div>
 <div class="nudges" aria-hidden="true">
@@ -34,7 +34,7 @@
     <div class="nav-group">
       <a class="nav-link" href="index.html#work" data-nav="work" aria-current="true">Work</a>
       <a class="nav-link" href="about.html">About</a>
-      <a class="nav-link" href="assets/resume/emily-zhang-resume.pdf" target="_blank" rel="noopener">Resume</a>
+      <a class="nav-link" href="assets/resume/emily-zhang-resume.pdf?v=2027" target="_blank" rel="noopener">Resume</a>
     </div>
   </nav>
 </header>
@@ -47,12 +47,8 @@
 
       <!-- The nudges themselves: they hang around the top of the page and scroll
            away with it, exactly like the feature they illustrate. Decorative. -->
-      <p class="eyebrow">XHacks 2026 · Best Presentation Prize</p>
-      <h1 class="page-title">Wait Room</h1>
-
-      <dl class="meta meta-band">
-
-        <!-- anchored to the band: one standing on it, one leaning past its right edge -->
+      <h1 class="page-title page-title--nudge">Wait Room
+        <!-- stands on the band, just after the title -->
         <span class="nudge nudge--fume" aria-hidden="true">
           <span class="rig">
             <img class="rig-layer rig-arml" src="assets/img/nudge-fume-arml.png" alt="" width="300" height="518">
@@ -61,13 +57,9 @@
             <img class="rig-layer rig-vein" src="assets/img/nudge-fume-vein.png" alt="" width="300" height="518">
           </span>
         </span>
+      </h1>
 
-        <span class="nudge nudge--wave" aria-hidden="true">
-          <span class="rig">
-            <img class="rig-layer rig-arm" src="assets/img/nudge-wave-arm.png" alt="" width="300" height="204">
-            <img class="rig-base" src="assets/img/nudge-wave-body.png" alt="" width="300" height="204">
-          </span>
-        </span>
+      <dl class="meta meta-band">
 
         <div>
           <dt>Role</dt>
@@ -86,6 +78,14 @@
           <dd>Figma</dd>
         </div>
       </dl>
+
+      <!-- leans in from the right edge of the screen, just below the band -->
+      <span class="nudge nudge--wave" aria-hidden="true">
+        <span class="rig">
+          <img class="rig-layer rig-arm" src="assets/img/nudge-wave-arm.png" alt="" width="300" height="204">
+          <img class="rig-base" src="assets/img/nudge-wave-body.png" alt="" width="300" height="204">
+        </span>
+      </span>
     </header>
 
     <div class="wrap">
@@ -102,41 +102,74 @@
               make waiting for late guests no longer frustrating but delightful.
             </p>
             <p>
-              This Project is done in a three-people team for XHacks 2026. We were selected
+              This Project is done in a three-people team for XHacks 2026, answering the
+              prompt “How to make the mundane playful?” We were selected
               into the final round and won the Best Presentation Prize for clear storytelling
               and design rationale.
             </p>
           </div>
         </section>
 
-        <div class="intro-col">
-          <section class="section reveal">
-            <h2 class="label">The problem</h2>
-            <div class="prose">
-              <p>
-                We’ve all experienced the frustration of waiting on someone who’s late. The
-                person waiting often feels awkward having to ask for updates, while the late
-                person has to manually send progress messages. There’s little real visibility
-                into what “5 minutes away” actually means, creating uncertainty on both sides.
-                As a result, the waiting experience becomes isolating and tedious.
-              </p>
-            </div>
-          </section>
-
-          <section class="section reveal">
-            <h2 class="label">Design goals</h2>
-            <div class="prose">
-              <p>
-                We aim to create an effective yet playful product that reduces the friction
-                around being late. Through seamless, low-effort integration, shared visibility,
-                and lighthearted interactions, it keeps users informed, present, and connected.
-                Wait Room reframes lateness with clarity and humor rather than guilt.
-              </p>
-            </div>
-          </section>
-        </div>
+        <section class="section reveal">
+          <h2 class="label">The problem</h2>
+          <div class="prose">
+            <p>
+              We’ve all experienced the frustration of waiting on someone who’s late. The
+              person waiting often feels awkward having to ask for updates, while the late
+              person has to manually send progress messages. There’s little real visibility
+              into what “5 minutes away” actually means, creating uncertainty on both sides.
+              As a result, the waiting experience becomes isolating and tedious.
+            </p>
+          </div>
+        </section>
 
       </div>
+
+      <section class="section reveal" aria-labelledby="goals-heading">
+        <h2 class="label" id="goals-heading">Design goals</h2>
+        <ul class="wr-goal-cards">
+          <li class="card">
+            <h3 class="feature-title">Zero friction setup</h3>
+            <p>Seamless integration into iMessage to reduce manual input.</p>
+          </li>
+          <li class="card">
+            <h3 class="feature-title">Enrich in-person interaction</h3>
+            <p>Enjoy the current company instead of fretting over those without.</p>
+          </li>
+          <li class="card">
+            <h3 class="feature-title">Shared visibility</h3>
+            <p>Encourage communication between all parties.</p>
+          </li>
+          <li class="card">
+            <h3 class="feature-title">Celebration over guilt</h3>
+            <p>Maintain relationships through reward and light humor.</p>
+          </li>
+        </ul>
+        <p class="wr-slogan">
+          Shared visibility builds accountability. Playfulness removes guilt. People show up better together.
+        </p>
+      </section>
+
+      <section class="section reveal" aria-labelledby="users-heading">
+        <h2 class="label" id="users-heading">Our users</h2>
+        <ul class="next-grid wr-users">
+          <li class="card wr-user wr-user--host">
+            <img class="wr-mascot" src="assets/img/wait-user-host.webp" alt="" aria-hidden="true" width="203" height="400" loading="lazy" decoding="async">
+            <h3 class="feature-title">The Host</h3>
+            <p>Makes the plans.<br>Keeps everyone on track.<br>“Did you see my message?”</p>
+          </li>
+          <li class="card wr-user wr-user--responsible">
+            <img class="wr-mascot" src="assets/img/wait-user-responsible.webp" alt="" aria-hidden="true" width="219" height="400" loading="lazy" decoding="async">
+            <h3 class="feature-title">The Responsible Guest</h3>
+            <p>Punctual.<br>Keeps the host sane.<br>Group chat MVP.</p>
+          </li>
+          <li class="card wr-user wr-user--late">
+            <img class="wr-mascot" src="assets/img/wait-user-late.webp" alt="" aria-hidden="true" width="343" height="400" loading="lazy" decoding="async">
+            <h3 class="feature-title">The Late Guest</h3>
+            <p>Bad time management skills.<br>Still part of the crew.</p>
+          </li>
+        </ul>
+      </section>
 
       <section class="section" aria-labelledby="features-heading">
         <h2 class="label reveal" id="features-heading">Features</h2>
@@ -259,10 +292,38 @@
         </div>
       </section>
 
+      <section class="section reveal" aria-labelledby="different-heading">
+        <h2 class="label" id="different-heading">What makes this different</h2>
+        <div class="prose prose--wide">
+          <p>
+            Other tools focus on planning or tracking.
+            Wait Room focuses on the social experience of waiting.
+          </p>
+        </div>
+        <dl class="wr-compare">
+          <div>
+            <dt>Group chats?</dt>
+            <dd>Automatic. No spam. No awkward silence.</dd>
+          </div>
+          <div>
+            <dt>Location sharing?</dt>
+            <dd>Event-specific. Not always-on tracking. Ends when everyone arrives.</dd>
+          </div>
+          <div>
+            <dt>Calendar apps?</dt>
+            <dd>Wait Room handles what happens when someone’s late.</dd>
+          </div>
+          <div>
+            <dt>Find My Friends?</dt>
+            <dd>Wait Room entertains the people who are waiting.</dd>
+          </div>
+        </dl>
+      </section>
+
       <nav class="page-nav" aria-label="Project navigation">
-        <a class="page-nav-next" href="keep-pennsylvania-beautiful.html">
+        <a class="page-nav-next" href="content-generation.html">
           <span class="page-nav-eyebrow">Next project</span>
-          <span class="page-nav-name">Keep Pennsylvania Beautiful <span class="arrow" aria-hidden="true">→</span></span>
+          <span class="page-nav-name">Content Generation <span class="arrow" aria-hidden="true">→</span></span>
         </a>
       </nav>
 
